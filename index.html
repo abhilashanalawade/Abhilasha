@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background-color:white;
+}
+
+
+/* Hero Section */
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+color:pink;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+font-size:20px;
+margin:10px 0;
+}
+
+.btn{
+margin-top:20px;
+padding:10px 25px;
+background:pink;
+color:pink;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#eee;
+}
+
+/* Sections */
+
+section{
+padding:60px 100px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+/* Skills */
+
+.skills-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.skill{
+background:pink;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Projects */
+
+.projects-container{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.project{
+background:pink;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+
+.contact{
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:300px;
+padding:10px;
+margin:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+</style>
+</head>
+
+<body>
+<h2>MyPortfolio</h2>
+
+<ul>
+<li><a href="D:\Abhilasha Nalawade\cov.html">Home</a></li>
+<li><a href="D:\Abhilasha Nalawade\cov.html">Personal profile</a></li>
+<li><a href="D:\Abhilasha Nalawade\acedamic.html">Academic Profile</a></li>
+<li><a href="D:\Abhilasha Nalawade\technical Profile1.html">Technical profile</a></li>
+<li><a href="D:\Abhilasha Nalawade\abhilasha.html">Contact</a></li>
+</ul>
+
+<!-- Hero -->
+
+<div class="hero">
+<h1>Hello, I'm Abhilasha</h1>
+<p>Web Developer |  Programmer</p>
+<button class="btn">click now</button>
+</div
+
+<!-- Skills -->
+
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="projects-container">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Personal portfolio created using HTML & CSS.</p>
+</div>
+
+<div class="project">
+<h3>Photograghy</h3>
+<p>Photography Website createdusingHTML & CSS.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact">
+<h2>Contact Me</h2>
+
+<form>
+<input type="text" placeholder="Abhilasha Vijay Nalawade"><br>
+<input type="email" placeholder="abhilashanalawade3@gmail.com"><br>
+<input type="Mobile No" placeholder="9764241101"></br>
+</form>
+
+</section>
+
+</body>
+</html>
